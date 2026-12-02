@@ -54,6 +54,7 @@ The goal isn't perfection. It's continuous improvement.
 | Web Frontend | React + TypeScript |
 | Build Tool | Vite |
 | Styling | Tailwind CSS |
+| Database | MySQL (8.0+ / 8.4 LTS) |
 | Database | MySQL |
 | Database Management | DBeaver |
 | AI Integration | Configurable AI Provider |
@@ -76,6 +77,8 @@ REZELLA follows a centralized backend architecture designed to support multiple 
                         |
           +-------------+-------------+
           |             |             |
+       Database      AI Gateway    Rule Engine
+        MySQL            |             |
         MySQL        AI Gateway    Rule Engine
                         |             |
                    AI Provider   Nutrition Logic
