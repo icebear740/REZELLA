@@ -54,7 +54,7 @@ The goal isn't perfection. It's continuous improvement.
 | Web Frontend | React + TypeScript |
 | Build Tool | Vite |
 | Styling | Tailwind CSS |
-| Database | PostgreSQL |
+| Database | MySQL |
 | Database Management | DBeaver |
 | AI Integration | Configurable AI Provider |
 | Mobile (Future) | React Native + Expo |
@@ -76,8 +76,7 @@ REZELLA follows a centralized backend architecture designed to support multiple 
                         |
           +-------------+-------------+
           |             |             |
-       Database      AI Gateway    Rule Engine
-      PostgreSQL        |             |
+        MySQL        AI Gateway    Rule Engine
                         |             |
                    AI Provider   Nutrition Logic
                         |
@@ -87,7 +86,7 @@ REZELLA follows a centralized backend architecture designed to support multiple 
                   React Native
 ```
 
-The web application and future mobile application will share the same backend, API, authentication system, and database.
+The web application and future mobile application will share the same backend, API, authentication system, and MySQL database.
 
 ## Project Structure
 
@@ -130,7 +129,7 @@ REZELLA is being developed incrementally, with the web platform as the first rel
 - [ ] **Phase 1 — Foundation**
   - Development environment and repository setup
   - Laravel backend initialization
-  - PostgreSQL database configuration
+  - MySQL database configuration
   - Authentication and API foundation
 
 - [ ] **Phase 2 — Web Platform**
