@@ -1,0 +1,16 @@
+{
+  "name": "rezella-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/web",
+    "packages/shared"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace=@rezella/web run dev",
+    "build": "npm --workspace=@rezella/shared run build && npm --workspace=@rezella/web run build",
+    "lint": "npm --workspace=@rezella/web run lint",
+    "typecheck": "npm --workspace=@rezella/shared run typecheck && npm --workspace=@rezella/web run typecheck",
+    "test": "npm --workspace=@rezella/web run test"
+  }
+}

@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --rezella-bg: #F8F6F0;
+  --rezella-surface: #FFFDF8;
+  --rezella-primary: #526B58;
+  --rezella-dark: #30483A;
+  --rezella-text: #252824;
+  --rezella-secondary: #5D625A;
+  --rezella-muted: #777A72;
+  --rezella-soft-green: #E6EDE5;
+  --rezella-beige: #EFE9DD;
+}
+
+body {
+  background-color: var(--rezella-bg);
+  color: var(--rezella-text);
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+}
