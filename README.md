@@ -55,6 +55,7 @@ The goal isn't perfection. It's continuous improvement.
 | Build Tool | Vite |
 | Styling | Tailwind CSS |
 | Database | MySQL (8.0+ / 8.4 LTS) |
+| Database | MySQL |
 | Database Management | DBeaver |
 | AI Integration | Configurable AI Provider |
 | Mobile (Future) | React Native + Expo |
@@ -78,6 +79,7 @@ REZELLA follows a centralized backend architecture designed to support multiple 
           |             |             |
        Database      AI Gateway    Rule Engine
         MySQL            |             |
+        MySQL        AI Gateway    Rule Engine
                         |             |
                    AI Provider   Nutrition Logic
                         |
@@ -87,7 +89,7 @@ REZELLA follows a centralized backend architecture designed to support multiple 
                   React Native
 ```
 
-The web application and future mobile application will share the same backend, API, authentication system, and database.
+The web application and future mobile application will share the same backend, API, authentication system, and MySQL database.
 
 ## Project Structure
 
